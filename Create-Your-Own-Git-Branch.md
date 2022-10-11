@@ -29,7 +29,7 @@ go to [this site](https://docs.github.com/en/authentication/keeping-your-account
 Then you should have made a new branch.
 
 # .gitignore
-In your branch I recommend creating a .gitignore file. You can search up a tutorial for it but the TL;DR is that you put in the names of files you don't want git to worry about. So if your stonks project folder has random junk in it you don't want to show up on your GitHub branch, add it to .gitignore.
+In your branch I recommend creating a .gitignore file. You can search up a tutorial for it but the TL;DR is that you put in the names of files you don't want git to worry about. So if your stonks project folder has random junk in it you don't want to show up when you go to commit changes, add it to .gitignore.
 
 Example:
 ```
