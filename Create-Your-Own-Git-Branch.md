@@ -32,9 +32,10 @@ Then you should have made a new branch.
 In your branch I recommend creating a .gitignore file. You can search up a tutorial for it but the TL;DR is that you put in the names of files you don't want git to worry about. So if your stonks project folder has random junk in it you don't want to show up when you go to commit changes, add it to .gitignore.
 
 Example:
-`__pycache__`
-
-This means git won't track your __pycache__ folder, because it's something local to your machine and doesn't need to be added to the project's codebase.
+```
+__pycache__
+```
+This means git won't track your `__pycache__` folder, because it's something local to your machine and doesn't need to be added to the project's codebase.
 See a sample python .gitignore [here](https://github.com/github/gitignore/blob/main/Python.gitignore)
 
 Feel free to edit this wiki if something is incorrect.
