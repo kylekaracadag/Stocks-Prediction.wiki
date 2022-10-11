@@ -19,12 +19,13 @@
 
 5. Enter your username
 
-**NOTE: **
+**NOTE:**
 It's also going to ask for a password, but if you enter a password it's not going to work. You have to create a GitHub "personal access token."
-
 go to [this site](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token#creating-a-token)
 
 6. follow the steps.
 7. Enter your token instead of your password.
 
-Then you should have made a new branch
+Then you should have made a new branch.
+
+Feel free to edit this wiki if something is incorrect.
